@@ -1,0 +1,168 @@
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    background-image: url(https://thptkontum.edu.vn/Uploads/images/2022/Tet%20N%C4%90%C3%A1n.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    overflow: hidden;
+}
+
+.firework{
+    --color: #ffd700;
+    position: fixed;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--color);
+    filter: drop-shadow(0 0 8px var(--color));
+    box-shadow:
+        0 -120px var(--color),
+        85px -85px var(--color),
+        120px 0 var(--color),
+        85px 85px var(--color),
+        0 120px var(--color),
+        -85px 85px var(--color),
+        -120px 0 var(--color),
+        -85px -85px var(--color),
+        60px -104px var(--color),
+        104px 60px var(--color),
+        -60px 104px var(--color),
+        -104px -60px var(--color);
+    opacity: 0;
+    z-index: 1;
+    animation: firework-burst 1.8s ease-out infinite;
+}
+
+.firework-1{
+    top: 18%;
+    left: 15%;
+    --color: #fe0026;
+}
+
+.firework-2{
+    top: 22%;
+    right: 18%;
+    --color: #ffd700;
+    animation-delay: 0.25s;
+}
+
+.firework-3{
+    bottom: 18%;
+    left: 22%;
+    --color: #00e5ff;
+    animation-delay: 0.5s;
+}
+
+.firework-4{
+    bottom: 24%;
+    right: 12%;
+    --color: #ff67c9;
+    animation-delay: 0.75s;
+}
+
+.firework-5{
+    top: 12%;
+    left: 48%;
+    --color: #b44cff;
+    animation-delay: 1s;
+}
+
+.firework-6{
+    top: 55%;
+    left: 8%;
+    --color: #ff8a00;
+    animation-delay: 1.25s;
+}
+
+.firework-7{
+    top: 8%;
+    right: 38%;
+    --color: #00ff55;
+    animation-delay: 1.5s;
+}
+
+.firework-8{
+    bottom: 8%;
+    left: 52%;
+    --color: #ffffff;
+    animation-delay: 0.9s;
+}
+
+@keyframes firework-burst{
+    0%, 10%{
+        opacity: 0;
+        transform: scale(0);
+    }
+    18%{
+        opacity: 1;
+    }
+    55%, 100%{
+        opacity: 0;
+        transform: scale(1.25);
+    }
+}
+
+#container{
+    position: relative;
+    z-index: 2;
+}
+
+#container{
+    height: 90vh;
+    width: 90vw;
+
+    display: flex;
+    flex-direction: column;   /* Xếp dọc */
+    justify-content: center;  /* Căn giữa dọc */
+    align-items: center;      /* Căn giữa ngang */
+    border-radius: 20px;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+#textbox{
+    width: 80%;
+    text-align: center;
+}
+
+h1{
+    border-radius: 10px;
+    color: rgb(0, 255, 13);
+}
+
+h2{
+    border-radius: 10px;
+    color: rgb(0, 255, 13);
+}
+
+#nameInput{
+    display: block;
+    margin: 20px auto 0 auto;
+    padding: 10px;
+    width: 50%;
+    border-radius: 10px;
+    border: none;
+}
+
+#send{
+    display: block;
+    margin: 20px auto 0 auto;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(0, 255, 13);
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#numBer{
+    text-align: center;
+    color: rgb(0, 255, 13);
+    font-size: 100px;
+    margin-top: 30px;
+}

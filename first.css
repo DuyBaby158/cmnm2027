@@ -1,0 +1,82 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: black;
+}
+
+/* Tiêu đề */
+h1{
+    text-align: center;
+    color: rgb(227, 108, 17);
+}
+h2{
+    text-align: center;
+    color: rgb(0, 255, 13);
+}
+
+/* Nhóm nút */
+.button-group{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+/* Style chung cho nút */
+.button-group button{
+    padding: 12px 30px;
+    border-radius: 25px;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Nút Rồi */
+#yesButton{
+    background-color: rgb(0, 255, 13);
+    color: black;
+}
+#yesButton[hidden]{
+    display: none;
+}
+
+/* Nút Sắp */
+#noButton{
+    background-color: white;
+    color: black;
+}
+
+/* Hover hiệu ứng */
+.button-group button:hover{
+    transform: scale(1.1);
+}
+.changepage{
+    text-decoration: none;
+    color: black;
+}
+#meme2{
+    position: absolute;
+    right: 75%;
+    bottom: 8%;
+    display: none;
+    z-index: 10;
+}
+#meme2 img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+#yesButton:hover ~ #meme2,
+#yesButton:active ~ #meme2{
+    display: block;
+}
+#meme2.is-visible{
+    display: block;
+}
